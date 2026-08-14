@@ -19,6 +19,10 @@ header:
 
 <!-- Important: When updating your email address, remember to change both the "text" (visible text) and the "link" (underlying hyperlink) fields. -->
 
+## Professional Summary
+
+Full Stack Software Engineer with 5 years of experience designing and building scalable enterprise applications in the fintech, travel, and visa domains. Experienced in React.js, Next.js, TypeScript, Node.js, NestJS, GraphQL, PostgreSQL,FastAPI,Flask, MongoDB, Docker, AWS, Azure, and CI/CD. Passionate about AI-powered solutions, microservices, cloud-native architecture, and building high-performance applications used by thousands of users.
+
 
 ## Experience
 
@@ -26,53 +30,36 @@ header:
   ~ thelcfgroup(Fintech Domain) 
   ~ 08/2024  - Present ( Bengaluru - Hybrid)
 
-- Successfully delivered and maintained multiple large-scale fintech platforms, including the Underwriting Project, ISO Portal, and Merchant Portal, ensuring high performance, scalability, reliability, and uninterrupted business operations.
+- Delivered and supported **3 enterprise fintech platforms** (Underwriting, ISO Portal, Merchant Portal), ensuring high availability and reliable business operations.
 
-- Provided technical leadership for frontend architecture and development, leveraging React, Redux, Next.js, TypeScript, and modern web technologies to create robust and scalable enterprise applications.
+- Architected scalable microservices using **Node.js, NestJS, Azure Service Bus, SQS, and scheduled workers**, improving system modularity and maintainability.
 
-- Architected and implemented scalable microservices with Node.js and NestJS, enabling Service Bus and SQS integrations, event-driven processing, and automated scheduling solutions.
+- Led frontend development using **React.js, Next.js, Redux Toolkit, TypeScript, and Material UI**, building reusable enterprise-grade components.
 
-- Identified and resolved critical production issues, including memory leaks, excessive RAM consumption, and performance bottlenecks, significantly enhancing application stability, reliability, and user experience.
+- Diagnosed and resolved production issues including **memory leaks, high RAM consumption, and performance bottlenecks**, significantly improving application stability and user experience.
 
-- Created and maintained reusable Web Components using Custom Elements and Shadow DOM, and developed a custom npm package for shared UI components.
+- Built reusable Web Components using **Custom Elements** and **Shadow DOM**, and published reusable UI components as internal npm packages.
 
-- Integrated and customized third-party React TypeScript packages to enhance UI/UX and performance.
+- Developed and deployed an **AI-powered chatbot using Ollama 3 LLM**, integrating business APIs with validation, fallback handling, and production-ready deployment.
 
-- Integrated a secure payment gateway system for a loan repayment platform, ensuring data protection and transaction integrity.
-
-- Collaborated closely with backend and DevOps teams to ensure seamless integration, scalability, and performance.
-- Followed best practices for code versioning, security, and responsive design in a production environment.
-- Created a custom AI chatbot from scratch using a trained Ollama 3 LLM model, enabling intelligent user interactions and automated support.
-- Integrated the chatbot with business APIs and deployed it in production with proper input validation, response accuracy, and fallback handling.
-- Followed modern development practices including CI/CD, Git, API integration, and responsive UI design.
+- Integrated secure payment gateways, CI/CD pipelines, and modern DevOps practices while collaborating closely with backend and infrastructure teams.
 
 
 **Software Engineer – Full Stack**
   ~ nowthingstodo 
   ~ 01/2024 - 08/2024 (kolkata)
 
-- Developed a role-based tour booking platform with distinct access levels: Admin, Subadmin, Merchant,
-Submerchant, and User.
-- Implemented centralized admin control panel for managing user permissions, merchant onboarding, tour
-package approvals, and operational settings.
+- Engineered a role-based travel booking platform supporting **Admin, Merchant, Submerchant, and Customer** workflows.
 
-- Built frontend registration and login workflows for merchants and users; access granted only after admin-level
-approval to ensure platform quality and security.
+- Developed secure authentication and approval workflows using **React, TypeScript, GraphQL, Apollo Server, and MongoDB**.
 
-- Enabled users to browse, book, and securely pay for tours with real-time availability checks and validations.
+- Designed responsive booking interfaces with real-time availability validation and secure online payment integration.
 
-- Integrated automated ticket generation and email delivery system to send digital tickets post successful payment.
+- Automated ticket generation and email delivery after successful bookings, reducing manual operational effort.
 
-- Designed and developed a responsive and user-friendly frontend using React and TypeScript, optimized for both
-mobile and desktop users.
+- Implemented RBAC, GraphQL validation layers, and optimized API queries to improve application security and backend performance.
 
-- Built backend services using GraphQL and modern backend technologies (e.g., Node.js, Apollo Server,
-MongoDB) to ensure fast response times and accurate, scalable data handling.
-
-- Ensured complete data flow security and performance using role-based API access, validation layers, and
-optimized GraphQL queries/mutations.
-
-- Integrated the OpenAI API to automatically generate tour-specific blogs and marketing content based on tour details and user inputs.
+- Integrated the OpenAI API to automatically generate tour-specific blogs and marketing content based on user inputs.
 
 
 **Software Engineer – Full Stack**
@@ -81,46 +68,36 @@ optimized GraphQL queries/mutations.
 
 
 
-- Started as an Fresher and transitioned into a full-time Full Stack Developer role, contributing to both internal and
-client-facing projects using React.js and Node.js.
+- Joined as a Graduate Software Engineer and progressed into a Full Stack Developer role, contributing to multiple client and internal applications.
 
-- Built reusable frontend components and implemented full-stack features across various modules, ensuring code
-scalability and consistency.
+- Developed scalable frontend modules using **React.js**, and backend APIs using **Node.js**, improving application maintainability.
 
-- Integrated secure payment gateways across platforms to support reliable and seamless user transactions.
+- Built reusable UI components and shared application modules, reducing development effort across multiple projects.
 
-- Developed and configured AI-powered chatbot functionality to enhance user interaction and support, using
-custom models and APIs.
+- Integrated secure payment gateways and RBAC-based administration features for enterprise applications.
 
-- Maintained and improved the Admin Panel, including role-based access control (RBAC) and backend
-enhancements for better performance and usability.
+- Developed AI-powered chatbot features using custom AI models and external APIs to improve customer engagement.
 
-- Worked in an agile development environment, participating in daily stand-ups, sprint planning, and reviews to
-ensure timely and quality delivery.
-
-- Designed and developed end-to-end Visa Consultation platform features, including:
-Frontend UI development,Backend API integration & development ,Secure payment implementation .
+- Delivered complete Visa Consultation platform features including frontend development, backend APIs, payment integration, and deployment support.
 
 
 
 
-## Skills
+## Technical Skills
 
-**Programming Languages:** <span class="iconify" data-icon="vscode-icons:file-type-js-official"></span> JavaScript, <span class="iconify" data-icon="vscode-icons:file-type-python"></span> Python
+**Languages:** JavaScript (ES6+), TypeScript, Python
 
-**Frontend Technologies:** React.js, Next.js, TypeScript, Redux Toolkit, HTML5, CSS3, Tailwind CSS, Bootstrap, Material UI, Web Components (Custom Elements, Shadow DOM)
+**Frontend:** React.js, Next.js, Redux Toolkit, HTML5, CSS3, Tailwind CSS, Bootstrap, Material UI, Web Components
 
-**Backend Technologies:** Node.js, NestJS, Python, REST APIs
+**Backend:** Node.js, NestJS, Express.js, REST APIs, GraphQL,FastAPI,Flask, Apollo Server
 
-**Databases & Caching:** MongoDB, PostgreSQL, SQL, Redis
+**Databases:** PostgreSQL, MongoDB, SQL, Redis
 
-**Cloud & DevOps:** Microsoft Azure, Azure AD B2C, AWS, Docker, CI/CD Pipelines, Azure DevOps, Deployment & Release Management
+**Cloud & DevOps:** Docker, AWS, Microsoft Azure, Azure AD B2C, Azure DevOps, CI/CD Pipelines
 
-**Tools & Practices:** Git, GitHub, Agile/Scrum, API Integration, Responsive Design, Performance Optimization, Code Review, System Design
+**AI & Automation:** Ollama LLM, OpenAI API, Prompt Engineering, AI Chatbots
 
-**AI & Automation:** Ollama LLM, AI Chatbot Development, Prompt Engineering, Business API Integration
-
-**Core Concepts:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Design Patterns, Problem Solving
+**Tools:** Git, GitHub, Agile/Scrum, System Design, API Integration, Performance Optimization
 
 
 ## Education
@@ -134,16 +111,21 @@ Frontend UI development,Backend API integration & development ,Secure payment im
 
 ## Open Source Contributions
 
-Published 3 NPM packages for React and Node.js, with features including reusable UI components, state
-management utilities, and API integration helpers.
- - 1.https://www.npmjs.com/package/kmsaiagent
- - 2.https://www.npmjs.com/package/kmsdatatable
+Published reusable npm packages for React and Node.js:
 
-  ## Achievements
+- kmsaiagent — AI Agent SDK
+- kmsdatatable — Reusable React DataTable
+- (Add third package)
 
-- Created a chatbot using the Ollama3 LLM model from scratch for user interaction automation.
+ ## Key Achievements
 
-- Reduced booking time by 40% through optimized API and UI workflows.
+- Built and deployed a production-ready AI chatbot powered by Ollama 3 LLM.
+
+- Reduced booking time by **40%** through frontend optimization and API improvements.
+
+- Published reusable open-source npm packages for React and Node.js.
+
+- Delivered multiple enterprise fintech platforms used in production.
 
 ## Soft Skills
 - Strong problem-solving and debugging skills
